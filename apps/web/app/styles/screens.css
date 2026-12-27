@@ -199,7 +199,7 @@ mark {
   align-items: start;
 }
 
-.row-list {
+ul.row-list {
   padding: var(--space-2);
 }
 
@@ -239,7 +239,7 @@ mark {
   flex: none;
 }
 
-.health-list {
+ul.health-list {
   display: grid;
   gap: var(--space-1);
   padding: var(--space-3) var(--space-5);

@@ -1,3 +1,5 @@
+const path = require('node:path');
+
 /** Routes from the earlier 17-page preview, mapped onto the workflow workspace. */
 const LEGACY_ROUTES = {
   '/projects': '/app',
@@ -24,6 +26,11 @@ const nextConfig = {
   distDir: process.env.KNOVRA_BUILD_DIR || '.next',
   transpilePackages: ['@knovra/contracts'],
   poweredByHeader: false,
+  // The engine is loaded by path at runtime, so the build cannot see that these files are needed.
+  experimental: {
+    outputFileTracingRoot: path.join(__dirname, '../..'),
+    outputFileTracingIncludes: process.env.KNOVRA_DEMO === '1' ? { '/**': ['./demo/**/*', '../../packages/local/src/**/*'] } : {},
+  },
   async redirects() {
     return Object.entries(LEGACY_ROUTES).map(([source, destination]) => ({ source, destination, permanent: false }));
   },

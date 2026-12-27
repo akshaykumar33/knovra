@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { DEMO, assertRoom, demoProject, demoVisitor, loadRecords, saveRecords, type DemoRecord } from './demo';
 import type { EngineFile, IndexedFile, Memory, MemoryKind, SearchHit, ContextPack, ProjectStatus, DoctorReport, IndexRun } from '../types';
 
 /** Shape of the @knovra/local engine, as used by the web workspace. */
@@ -13,7 +14,8 @@ interface Engine {
   doctor(): DoctorReport;
   search(query: string, options?: { limit?: number }): SearchHit[];
   context(task: string, options?: { maxChars?: number; limit?: number }): ContextPack;
-  remember(input: { kind: MemoryKind; title: string; body: string; supersedes?: string | null }): Record<string, unknown>;
+  remember(input: { kind: MemoryKind; title: string; body: string; supersedes?: string | null; id?: string }): Record<string, unknown>;
+  db: { prepare(sql: string): { run(...values: unknown[]): unknown } };
   memories(options?: { includeSuperseded?: boolean }): Record<string, unknown>[];
   files(): IndexedFile[];
   file(path: string): EngineFile | null;
@@ -60,12 +62,43 @@ function loadEngine(): Promise<EngineModule> {
 /** Opens the project store for one request and always closes it. */
 export async function withProject<T>(work: (engine: Engine) => T): Promise<T> {
   const { Knovra } = await loadEngine();
+  if (DEMO) return withDemoProject(Knovra, work);
   const engine = new Knovra(projectRoot());
   try {
     return work(engine);
   } finally {
     engine.close();
   }
+}
+
+/** Hosted demo: open the visitor's own copy, restore what they saved before, and keep what is new. */
+async function withDemoProject<T>(Knovra: EngineModule['Knovra'], work: (engine: Engine) => T): Promise<T> {
+  const visitor = demoVisitor();
+  const saved = await loadRecords(visitor);
+  const engine = new Knovra(demoProject(visitor));
+  let result: T;
+  let fresh: DemoRecord[];
+  try {
+    const all = () => engine.memories({ includeSuperseded: true }) as unknown as DemoRecord[];
+    const present = new Set(all().map((m) => m.id));
+    for (const { created_at, ...record } of saved) {
+      if (present.has(record.id)) continue;
+      engine.remember({ ...record, kind: record.kind as MemoryKind });
+      engine.db.prepare('UPDATE memories SET created_at=? WHERE id=?').run(created_at, record.id);
+      present.add(record.id);
+    }
+    const remember = engine.remember.bind(engine);
+    engine.remember = (input) => {
+      assertRoom(saved.length);
+      return remember(input);
+    };
+    result = work(engine);
+    fresh = all().filter((m) => !present.has(m.id));
+  } finally {
+    engine.close();
+  }
+  if (fresh.length) await saveRecords(visitor, fresh);
+  return result;
 }
 
 export async function engineVersion(): Promise<string> {

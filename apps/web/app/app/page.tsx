@@ -7,6 +7,7 @@ import { withProject, readStatus, readMemories, changedSinceIndex } from '@/lib/
 import { readCommits } from '@/lib/server/git';
 import { plural, relativeTime } from '@/lib/format';
 import type { Memory } from '@/lib/types';
+import { DEMO } from '@/lib/server/demo';
 
 export const dynamic = 'force-dynamic';
 
@@ -33,7 +34,7 @@ export default async function OverviewPage() {
     <>
       <PageHeader
         title={status.project}
-        description={<span className="mono small">{status.root}</span>}
+        description={DEMO ? 'Your private copy of the sample project' : <span className="mono small">{status.root}</span>}
         meta={
           indexed ? (
             <>

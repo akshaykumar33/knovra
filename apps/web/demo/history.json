@@ -1,0 +1,4432 @@
+[
+ {
+  "hash": "67849dfc7b042cdc57dac902e54b8fd78c32132a",
+  "shortHash": "67849df",
+  "author": "akshaykumar33",
+  "date": "2026-10-25T10:44:47+05:30",
+  "subject": "docs(git): add github achievements playbook and pairing protocol",
+  "body": "Co-authored-by: Akshaykumarpatil333 <123820292+Akshaykumarpatil333@users.noreply.github.com>",
+  "files": [
+   {
+    "path": "GITHUB_ACHIEVEMENTS_PLAYBOOK.md",
+    "added": 152,
+    "removed": 0
+   },
+   {
+    "path": "docs/GITHUB_ACHIEVEMENTS_PLAYBOOK.md",
+    "added": 152,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "2453a87507a0d7317bc256a9f7dccad13ccd484b",
+  "shortHash": "2453a87",
+  "author": "akshaykumar33",
+  "date": "2026-10-12T10:18:46+05:30",
+  "subject": "chore(foundation): restore the knovra v1 product",
+  "body": "The virtual office restart of 2026-10-10 replaced knovra v1 here by\nmistake; that work belongs in the kynetra repository and has moved\nthere with its history. This restores the tree exactly as it was at\narchive/knovra-v1. The office commits stay in this repo's history and\non their branches.\n\nTwo small changes from the archived tree get it through gates that\nwere added after those files: allowlist entries for the redactor's\ntest fixtures (AWS's documented example key, sequential fake tokens\nand a placeholder password; none is a live credential), and the API's\nstartup message now goes through Nest's Logger instead of console.log.",
+  "files": [
+   {
+    "path": ".editorconfig",
+    "added": 0,
+    "removed": 12
+   },
+   {
+    "path": ".env.example",
+    "added": 74,
+    "removed": 0
+   },
+   {
+    "path": ".gitattributes",
+    "added": 0,
+    "removed": 4
+   },
+   {
+    "path": ".githooks/commit-msg",
+    "added": 60,
+    "removed": 0
+   },
+   {
+    "path": ".githooks/pre-commit",
+    "added": 180,
+    "removed": 0
+   },
+   {
+    "path": ".github/pull_request_template.md",
+    "added": 80,
+    "removed": 0
+   },
+   {
+    "path": ".github/workflows/ci.yml",
+    "added": 188,
+    "removed": 26
+   },
+   {
+    "path": ".github/workflows/local-package.yml",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": ".gitignore",
+    "added": 110,
+    "removed": 8
+   },
+   {
+    "path": ".prettierignore",
+    "added": 0,
+    "removed": 6
+   },
+   {
+    "path": ".prettierrc.json",
+    "added": 0,
+    "removed": 6
+   },
+   {
+    "path": ".secret-scan-allow",
+    "added": 27,
+    "removed": 0
+   },
+   {
+    "path": "CLAUDE.md",
+    "added": 12,
+    "removed": 62
+   },
+   {
+    "path": "KNOVRA.yaml.example",
+    "added": 40,
+    "removed": 0
+   },
+   {
+    "path": "PROMPT_INDEX.md",
+    "added": 100,
+    "removed": 0
+   },
+   {
+    "path": "README.md",
+    "added": 103,
+    "removed": 26
+   },
+   {
+    "path": "ROADMAP.md",
+    "added": 89,
+    "removed": 0
+   },
+   {
+    "path": "agents/CLAUDE.md",
+    "added": 39,
+    "removed": 0
+   },
+   {
+    "path": "agents/CODEX.md",
+    "added": 35,
+    "removed": 0
+   },
+   {
+    "path": "agents/GENERIC_AGENT.md",
+    "added": 51,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/Dockerfile",
+    "added": 24,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/package.json",
+    "added": 28,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/src/app.module.ts",
+    "added": 10,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/src/health/health.controller.ts",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/src/health/health.service.ts",
+    "added": 22,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/src/main.ts",
+    "added": 12,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/tsconfig.json",
+    "added": 22,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/.env.example",
+    "added": 0,
+    "removed": 21
+   },
+   {
+    "path": "apps/server/drizzle.config.ts",
+    "added": 0,
+    "removed": 7
+   },
+   {
+    "path": "apps/server/drizzle/0000_init.sql",
+    "added": 0,
+    "removed": 133
+   },
+   {
+    "path": "apps/server/drizzle/meta/0000_snapshot.json",
+    "added": 0,
+    "removed": 972
+   },
+   {
+    "path": "apps/server/drizzle/meta/_journal.json",
+    "added": 0,
+    "removed": 13
+   },
+   {
+    "path": "apps/server/package.json",
+    "added": 0,
+    "removed": 33
+   },
+   {
+    "path": "apps/server/src/app.test.ts",
+    "added": 0,
+    "removed": 246
+   },
+   {
+    "path": "apps/server/src/app.ts",
+    "added": 0,
+    "removed": 44
+   },
+   {
+    "path": "apps/server/src/auth/routes.ts",
+    "added": 0,
+    "removed": 131
+   },
+   {
+    "path": "apps/server/src/auth/sessions.ts",
+    "added": 0,
+    "removed": 45
+   },
+   {
+    "path": "apps/server/src/auth/tokens.ts",
+    "added": 0,
+    "removed": 7
+   },
+   {
+    "path": "apps/server/src/auth/users.ts",
+    "added": 0,
+    "removed": 26
+   },
+   {
+    "path": "apps/server/src/config.ts",
+    "added": 0,
+    "removed": 55
+   },
+   {
+    "path": "apps/server/src/db/cli.ts",
+    "added": 0,
+    "removed": 11
+   },
+   {
+    "path": "apps/server/src/db/client.ts",
+    "added": 0,
+    "removed": 46
+   },
+   {
+    "path": "apps/server/src/db/schema.ts",
+    "added": 0,
+    "removed": 193
+   },
+   {
+    "path": "apps/server/src/db/seed.ts",
+    "added": 0,
+    "removed": 189
+   },
+   {
+    "path": "apps/server/src/http/access.ts",
+    "added": 0,
+    "removed": 30
+   },
+   {
+    "path": "apps/server/src/http/errors.ts",
+    "added": 0,
+    "removed": 44
+   },
+   {
+    "path": "apps/server/src/main.ts",
+    "added": 0,
+    "removed": 21
+   },
+   {
+    "path": "apps/server/src/realtime/realtime.test.ts",
+    "added": 0,
+    "removed": 155
+   },
+   {
+    "path": "apps/server/src/realtime/room.ts",
+    "added": 0,
+    "removed": 167
+   },
+   {
+    "path": "apps/server/src/realtime/routes.ts",
+    "added": 0,
+    "removed": 81
+   },
+   {
+    "path": "apps/server/src/routes/api.ts",
+    "added": 0,
+    "removed": 238
+   },
+   {
+    "path": "apps/server/src/routes/voice.ts",
+    "added": 0,
+    "removed": 35
+   },
+   {
+    "path": "apps/server/tsconfig.json",
+    "added": 0,
+    "removed": 5
+   },
+   {
+    "path": "apps/web/Dockerfile",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/context/route.ts",
+    "added": 16,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/file/route.ts",
+    "added": 16,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/files/route.ts",
+    "added": 12,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/health/route.ts",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/history/route.ts",
+    "added": 10,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/index/route.ts",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/memories/route.ts",
+    "added": 34,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/search/route.ts",
+    "added": 16,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/status/route.ts",
+    "added": 12,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/app/connect/page.tsx",
+    "added": 119,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/app/context/page.tsx",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/app/explore/page.tsx",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/app/history/page.tsx",
+    "added": 20,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/app/layout.tsx",
+    "added": 12,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/app/loading.tsx",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/app/memory/page.tsx",
+    "added": 27,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/app/page.tsx",
+    "added": 299,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/app/settings/page.tsx",
+    "added": 76,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/layout.tsx",
+    "added": 67,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/page.tsx",
+    "added": 191,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/styles/base.css",
+    "added": 655,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/styles/screens.css",
+    "added": 1370,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/styles/shell.css",
+    "added": 446,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/styles/site.css",
+    "added": 411,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/styles/tokens.css",
+    "added": 172,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/shell/CommandPalette.tsx",
+    "added": 117,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/shell/PageHeader.tsx",
+    "added": 23,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/shell/Sidebar.tsx",
+    "added": 132,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/shell/ThemeSwitch.tsx",
+    "added": 61,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/shell/Wordmark.tsx",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/shell/WorkspaceShell.tsx",
+    "added": 31,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/shell/nav.ts",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/ClientTabs.tsx",
+    "added": 59,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/ContextView.tsx",
+    "added": 282,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/CopyBlock.tsx",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/EngineUnavailable.tsx",
+    "added": 33,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/ExploreView.tsx",
+    "added": 246,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/FileTree.tsx",
+    "added": 69,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/FileViewer.tsx",
+    "added": 144,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/Highlight.tsx",
+    "added": 22,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/HistoryView.tsx",
+    "added": 178,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/IndexButton.tsx",
+    "added": 42,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/MemoryView.tsx",
+    "added": 366,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/RecordBody.tsx",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/components/workspace/syntax.ts",
+    "added": 174,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/index.html",
+    "added": 0,
+    "removed": 17
+   },
+   {
+    "path": "apps/web/lib/client.ts",
+    "added": 35,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/lib/format.ts",
+    "added": 47,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/lib/server/engine.ts",
+    "added": 127,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/lib/server/git.ts",
+    "added": 40,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/lib/server/http.ts",
+    "added": 25,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/lib/types.ts",
+    "added": 83,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/lib/url.ts",
+    "added": 52,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/middleware.ts",
+    "added": 24,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/next-env.d.ts",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/next.config.js",
+    "added": 45,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/package.json",
+    "added": 25,
+    "removed": 15
+   },
+   {
+    "path": "apps/web/public/README.md",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/App.tsx",
+    "added": 0,
+    "removed": 95
+   },
+   {
+    "path": "apps/web/src/api.ts",
+    "added": 0,
+    "removed": 74
+   },
+   {
+    "path": "apps/web/src/hud/Hud.tsx",
+    "added": 0,
+    "removed": 330
+   },
+   {
+    "path": "apps/web/src/hud/Voice.tsx",
+    "added": 0,
+    "removed": 134
+   },
+   {
+    "path": "apps/web/src/main.tsx",
+    "added": 0,
+    "removed": 10
+   },
+   {
+    "path": "apps/web/src/realtime.ts",
+    "added": 0,
+    "removed": 160
+   },
+   {
+    "path": "apps/web/src/screens/Onboarding.tsx",
+    "added": 0,
+    "removed": 148
+   },
+   {
+    "path": "apps/web/src/screens/SignIn.tsx",
+    "added": 0,
+    "removed": 104
+   },
+   {
+    "path": "apps/web/src/state.ts",
+    "added": 0,
+    "removed": 209
+   },
+   {
+    "path": "apps/web/src/styles.css",
+    "added": 0,
+    "removed": 679
+   },
+   {
+    "path": "apps/web/src/vite-env.d.ts",
+    "added": 0,
+    "removed": 1
+   },
+   {
+    "path": "apps/web/src/voice.ts",
+    "added": 0,
+    "removed": 203
+   },
+   {
+    "path": "apps/web/src/world/Avatar.tsx",
+    "added": 0,
+    "removed": 111
+   },
+   {
+    "path": "apps/web/src/world/Floor.tsx",
+    "added": 0,
+    "removed": 259
+   },
+   {
+    "path": "apps/web/src/world/Office.tsx",
+    "added": 0,
+    "removed": 52
+   },
+   {
+    "path": "apps/web/src/world/People.tsx",
+    "added": 0,
+    "removed": 356
+   },
+   {
+    "path": "apps/web/tsconfig.json",
+    "added": 37,
+    "removed": 4
+   },
+   {
+    "path": "apps/web/vite.config.ts",
+    "added": 0,
+    "removed": 30
+   },
+   {
+    "path": "docs/ARCHITECTURE.md",
+    "added": 154,
+    "removed": 0
+   },
+   {
+    "path": "docs/CONTEXT_MEMORY.md",
+    "added": 39,
+    "removed": 0
+   },
+   {
+    "path": "docs/GIT_RULES.md",
+    "added": 437,
+    "removed": 0
+   },
+   {
+    "path": "docs/PREMIUM_PRODUCT_DESIGN_PROMPT.md",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "docs/PRODUCT.md",
+    "added": 67,
+    "removed": 0
+   },
+   {
+    "path": "docs/UI_CONCEPT_DIRECTIONS.md",
+    "added": 24,
+    "removed": 0
+   },
+   {
+    "path": "docs/WEB_UI_AUDIT.md",
+    "added": 57,
+    "removed": 0
+   },
+   {
+    "path": "docs/decisions/ADR-001-polyglot-monorepo.md",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "docs/decisions/ADR-002-neo4j-property-graph.md",
+    "added": 31,
+    "removed": 0
+   },
+   {
+    "path": "docs/decisions/ADR-003-pgvector-semantic-memory.md",
+    "added": 28,
+    "removed": 0
+   },
+   {
+    "path": "docs/decisions/ADR-004-resilient-hybrid-vector-store.md",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "docs/decisions/ADR-005-zero-defect-git-intervention.md",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/2026-09-14-route-audit.md",
+    "added": 25,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/2026-09-14-ui-repairs.md",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/IMPLEMENTATION_PLAN.md",
+    "added": 49,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/compact-context-example.json",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/reference-manifest.json",
+    "added": 91,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/skills/compact-project-memory/SKILL.md",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/skills/premium-art-direction/SKILL.md",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/skills/product-design-system/SKILL.md",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/skills/purposeful-ui-motion/SKILL.md",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/skills/responsive-product-layout/SKILL.md",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "docs/design/skills/visual-product-qa/SKILL.md",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "docs/perf/phase-03-presence.md",
+    "added": 0,
+    "removed": 51
+   },
+   {
+    "path": "docs/privacy.md",
+    "added": 0,
+    "removed": 44
+   },
+   {
+    "path": "docs/roadmap/PROMPT_RULES.md",
+    "added": 0,
+    "removed": 30
+   },
+   {
+    "path": "docs/roadmap/README.md",
+    "added": 0,
+    "removed": 102
+   },
+   {
+    "path": "docs/roadmap/phases/00-floor-prototype.md",
+    "added": 0,
+    "removed": 33
+   },
+   {
+    "path": "docs/roadmap/phases/01-foundation.md",
+    "added": 0,
+    "removed": 67
+   },
+   {
+    "path": "docs/roadmap/phases/02-accounts-and-data.md",
+    "added": 0,
+    "removed": 59
+   },
+   {
+    "path": "docs/roadmap/phases/03-realtime-presence.md",
+    "added": 0,
+    "removed": 52
+   },
+   {
+    "path": "docs/roadmap/phases/04-proximity-voice.md",
+    "added": 0,
+    "removed": 62
+   },
+   {
+    "path": "docs/roadmap/phases/05-rooms-and-etiquette.md",
+    "added": 0,
+    "removed": 51
+   },
+   {
+    "path": "docs/roadmap/phases/06-office-designer.md",
+    "added": 0,
+    "removed": 57
+   },
+   {
+    "path": "docs/roadmap/phases/07-buildings-and-campus.md",
+    "added": 0,
+    "removed": 50
+   },
+   {
+    "path": "docs/roadmap/phases/08-hybrid-bridge.md",
+    "added": 0,
+    "removed": 43
+   },
+   {
+    "path": "docs/roadmap/phases/09-feels-like-home.md",
+    "added": 0,
+    "removed": 46
+   },
+   {
+    "path": "docs/roadmap/phases/10-mobile-and-performance.md",
+    "added": 0,
+    "removed": 46
+   },
+   {
+    "path": "docs/roadmap/phases/11-production-and-beta.md",
+    "added": 0,
+    "removed": 49
+   },
+   {
+    "path": "docs/roadmap/phases/12-map-arrival.md",
+    "added": 0,
+    "removed": 46
+   },
+   {
+    "path": "docs/spikes/livekit-spatial.md",
+    "added": 0,
+    "removed": 68
+   },
+   {
+    "path": "docs/transcripts/chatgpt_session_01.json",
+    "added": 30,
+    "removed": 0
+   },
+   {
+    "path": "docs/transcripts/claude_code_session_01.json",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "e2e/account.spec.ts",
+    "added": 0,
+    "removed": 40
+   },
+   {
+    "path": "e2e/floor.spec.ts",
+    "added": 0,
+    "removed": 44
+   },
+   {
+    "path": "e2e/helpers.ts",
+    "added": 0,
+    "removed": 24
+   },
+   {
+    "path": "e2e/presence.spec.ts",
+    "added": 0,
+    "removed": 78
+   },
+   {
+    "path": "e2e/voice.spec.ts",
+    "added": 0,
+    "removed": 117
+   },
+   {
+    "path": "eslint.config.js",
+    "added": 0,
+    "removed": 23
+   },
+   {
+    "path": "graph/queries.cypher",
+    "added": 67,
+    "removed": 0
+   },
+   {
+    "path": "graph/schema.cypher",
+    "added": 34,
+    "removed": 0
+   },
+   {
+    "path": "infra/docker/docker-compose.yml",
+    "added": 132,
+    "removed": 0
+   },
+   {
+    "path": "infra/docker/init-postgres.sql",
+    "added": 38,
+    "removed": 0
+   },
+   {
+    "path": "infra/terraform/main.tf",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "infra/terraform/variables.tf",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "knovra.yaml",
+    "added": 79,
+    "removed": 0
+   },
+   {
+    "path": "package-lock.json",
+    "added": 3503,
+    "removed": 6231
+   },
+   {
+    "path": "package.json",
+    "added": 32,
+    "removed": 52
+   },
+   {
+    "path": "packages/config/package.json",
+    "added": 15,
+    "removed": 0
+   },
+   {
+    "path": "packages/config/src/index.ts",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "packages/config/src/schema.ts",
+    "added": 44,
+    "removed": 0
+   },
+   {
+    "path": "packages/config/tsconfig.json",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/package.json",
+    "added": 15,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/proto/service.proto",
+    "added": 37,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/src/context.ts",
+    "added": 38,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/src/events.ts",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/src/health.ts",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/src/index.ts",
+    "added": 3,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/tsconfig.json",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/CHANGELOG.md",
+    "added": 18,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/INTEGRATION.md",
+    "added": 34,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/README.md",
+    "added": 56,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/ROADMAP.md",
+    "added": 16,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/package.json",
+    "added": 12,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/pnpm-lock.yaml",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/src/cli.mjs",
+    "added": 34,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/src/files.mjs",
+    "added": 74,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/src/index.d.ts",
+    "added": 4,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/src/index.mjs",
+    "added": 216,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/src/mcp.mjs",
+    "added": 34,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/src/memory-graph.mjs",
+    "added": 61,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/src/parsers.mjs",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/test/local.test.mjs",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/test/memory-graph.test.mjs",
+    "added": 49,
+    "removed": 0
+   },
+   {
+    "path": "packages/local/test/symbols.test.mjs",
+    "added": 36,
+    "removed": 0
+   },
+   {
+    "path": "packages/mcp/package.json",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "packages/mcp/src/index.ts",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "packages/mcp/src/types.ts",
+    "added": 50,
+    "removed": 0
+   },
+   {
+    "path": "packages/mcp/tsconfig.json",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/package.json",
+    "added": 0,
+    "removed": 12
+   },
+   {
+    "path": "packages/shared/src/index.ts",
+    "added": 0,
+    "removed": 7
+   },
+   {
+    "path": "packages/shared/src/knock.test.ts",
+    "added": 0,
+    "removed": 23
+   },
+   {
+    "path": "packages/shared/src/knock.ts",
+    "added": 0,
+    "removed": 23
+   },
+   {
+    "path": "packages/shared/src/layout.test.ts",
+    "added": 0,
+    "removed": 41
+   },
+   {
+    "path": "packages/shared/src/layout.ts",
+    "added": 0,
+    "removed": 148
+   },
+   {
+    "path": "packages/shared/src/movement.test.ts",
+    "added": 0,
+    "removed": 42
+   },
+   {
+    "path": "packages/shared/src/movement.ts",
+    "added": 0,
+    "removed": 24
+   },
+   {
+    "path": "packages/shared/src/pathfinding.test.ts",
+    "added": 0,
+    "removed": 47
+   },
+   {
+    "path": "packages/shared/src/pathfinding.ts",
+    "added": 0,
+    "removed": 100
+   },
+   {
+    "path": "packages/shared/src/proximity.test.ts",
+    "added": 0,
+    "removed": 33
+   },
+   {
+    "path": "packages/shared/src/proximity.ts",
+    "added": 0,
+    "removed": 29
+   },
+   {
+    "path": "packages/shared/src/realtime.test.ts",
+    "added": 0,
+    "removed": 34
+   },
+   {
+    "path": "packages/shared/src/realtime.ts",
+    "added": 0,
+    "removed": 60
+   },
+   {
+    "path": "packages/shared/src/voice.test.ts",
+    "added": 0,
+    "removed": 56
+   },
+   {
+    "path": "packages/shared/src/voice.ts",
+    "added": 0,
+    "removed": 43
+   },
+   {
+    "path": "packages/shared/tsconfig.json",
+    "added": 0,
+    "removed": 4
+   },
+   {
+    "path": "phases/01_FOUNDATION.md",
+    "added": 64,
+    "removed": 0
+   },
+   {
+    "path": "phases/02_PROJECT_INGESTION.md",
+    "added": 44,
+    "removed": 0
+   },
+   {
+    "path": "phases/03_CODE_INTELLIGENCE.md",
+    "added": 53,
+    "removed": 0
+   },
+   {
+    "path": "phases/04_CONTEXT_GRAPH.md",
+    "added": 68,
+    "removed": 0
+   },
+   {
+    "path": "phases/05_SEMANTIC_MEMORY.md",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "phases/06_DECISION_MEMORY.md",
+    "added": 39,
+    "removed": 0
+   },
+   {
+    "path": "phases/07_CONVERSATION_GIT_MEMORY.md",
+    "added": 46,
+    "removed": 0
+   },
+   {
+    "path": "phases/08_CONTEXT_PLANNER.md",
+    "added": 43,
+    "removed": 0
+   },
+   {
+    "path": "phases/09_MCP_AGENT_GATEWAY.md",
+    "added": 35,
+    "removed": 0
+   },
+   {
+    "path": "phases/10_AGENT_EVENTS.md",
+    "added": 39,
+    "removed": 0
+   },
+   {
+    "path": "phases/11_INCREMENTAL_INDEXING.md",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "phases/12_IMPACT_ANALYSIS.md",
+    "added": 39,
+    "removed": 0
+   },
+   {
+    "path": "phases/13_WEB_DASHBOARD.md",
+    "added": 43,
+    "removed": 0
+   },
+   {
+    "path": "phases/14_LOCAL_FIRST_DESKTOP.md",
+    "added": 29,
+    "removed": 0
+   },
+   {
+    "path": "phases/15_CLOUD_TEAM_SECURITY.md",
+    "added": 48,
+    "removed": 0
+   },
+   {
+    "path": "phases/16_EVALUATION_PRODUCTION.md",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "playwright.config.ts",
+    "added": 0,
+    "removed": 66
+   },
+   {
+    "path": "prompts/00_MASTER_SYSTEM_PROMPT.md",
+    "added": 124,
+    "removed": 0
+   },
+   {
+    "path": "prompts/01_REPO_AUDIT_PROMPT.md",
+    "added": 31,
+    "removed": 0
+   },
+   {
+    "path": "prompts/02_IMPLEMENT_PHASE_PROMPT.md",
+    "added": 53,
+    "removed": 0
+   },
+   {
+    "path": "prompts/03_DEBUG_PROMPT.md",
+    "added": 31,
+    "removed": 0
+   },
+   {
+    "path": "prompts/04_REFACTOR_PROMPT.md",
+    "added": 33,
+    "removed": 0
+   },
+   {
+    "path": "prompts/05_WEB_DEV_PROMPT.md",
+    "added": 1722,
+    "removed": 0
+   },
+   {
+    "path": "prompts/06_RESPONSIVE_PROMPT.md",
+    "added": 1127,
+    "removed": 0
+   },
+   {
+    "path": "prompts/07_UIUX_DELIVERY_PROMPT.md",
+    "added": 375,
+    "removed": 0
+   },
+   {
+    "path": "quality/ARCHITECTURE_REVIEW_PROMPT.md",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "quality/PERFORMANCE_REVIEW_PROMPT.md",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "quality/PHASE_ACCEPTANCE_PROMPT.md",
+    "added": 48,
+    "removed": 0
+   },
+   {
+    "path": "quality/SECURITY_REVIEW_PROMPT.md",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "scripts/check-budget.mjs",
+    "added": 0,
+    "removed": 27
+   },
+   {
+    "path": "scripts/get-livekit.mjs",
+    "added": 0,
+    "removed": 53
+   },
+   {
+    "path": "scripts/load-presence.mjs",
+    "added": 0,
+    "removed": 94
+   },
+   {
+    "path": "scripts/measure-fps.mjs",
+    "added": 0,
+    "removed": 50
+   },
+   {
+    "path": "scripts/run-livekit.mjs",
+    "added": 0,
+    "removed": 10
+   },
+   {
+    "path": "services/code-indexer/Cargo.lock",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/Cargo.toml",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/Dockerfile",
+    "added": 15,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/cli/Cargo.toml",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/cli/src/main.rs",
+    "added": 372,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/Cargo.toml",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/graph.rs",
+    "added": 66,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/lib.rs",
+    "added": 440,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/models.rs",
+    "added": 142,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/go.rs",
+    "added": 179,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/mod.rs",
+    "added": 69,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/python.rs",
+    "added": 154,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/rust.rs",
+    "added": 224,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/typescript.rs",
+    "added": 268,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/scanner.rs",
+    "added": 212,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/storage.rs",
+    "added": 99,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/Dockerfile",
+    "added": 16,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/chunking/__init__.py",
+    "added": 3,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/chunking/chunker.py",
+    "added": 169,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/config.py",
+    "added": 35,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/conversation/__init__.py",
+    "added": 37,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/conversation/extractor.py",
+    "added": 208,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/conversation/models.py",
+    "added": 78,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/conversation/parsers.py",
+    "added": 330,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/conversation/storage.py",
+    "added": 105,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/decision/__init__.py",
+    "added": 27,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/decision/models.py",
+    "added": 98,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/decision/storage.py",
+    "added": 196,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/embeddings/__init__.py",
+    "added": 15,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/embeddings/adapter.py",
+    "added": 175,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/events/__init__.py",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/events/bus.py",
+    "added": 114,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/events/dead_letter.py",
+    "added": 73,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/events/models.py",
+    "added": 102,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/events/processor.py",
+    "added": 239,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/freshness/__init__.py",
+    "added": 19,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/freshness/models.py",
+    "added": 83,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/git_memory/__init__.py",
+    "added": 23,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/git_memory/models.py",
+    "added": 81,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/git_memory/storage.py",
+    "added": 191,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/impact/__init__.py",
+    "added": 27,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/impact/analyzer.py",
+    "added": 637,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/impact/models.py",
+    "added": 99,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/main.py",
+    "added": 822,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/mcp/__init__.py",
+    "added": 25,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/mcp/handler.py",
+    "added": 561,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/mcp/models.py",
+    "added": 53,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/mcp/tools.py",
+    "added": 219,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/models.py",
+    "added": 105,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/planner/__init__.py",
+    "added": 35,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/planner/engine.py",
+    "added": 254,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/planner/models.py",
+    "added": 68,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/planner/pipeline.py",
+    "added": 193,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/security/__init__.py",
+    "added": 3,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/security/redactor.py",
+    "added": 54,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/storage/__init__.py",
+    "added": 15,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/storage/vector_store.py",
+    "added": 520,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/pyproject.toml",
+    "added": 30,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/requirements.txt",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_agent_events.py",
+    "added": 250,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_chunking.py",
+    "added": 78,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_context_planner.py",
+    "added": 223,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_conversation_git_memory.py",
+    "added": 300,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_decision_memory.py",
+    "added": 185,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_embeddings.py",
+    "added": 43,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_health.py",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_impact_analysis.py",
+    "added": 286,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_incremental_indexing.py",
+    "added": 144,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_mcp_gateway.py",
+    "added": 321,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_semantic_api.py",
+    "added": 132,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_vector_store.py",
+    "added": 66,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/verify_event_learning.py",
+    "added": 195,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/verify_impact_analysis.py",
+    "added": 256,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/verify_incremental_indexing.py",
+    "added": 152,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/verify_multi_agent_mcp.py",
+    "added": 232,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/Dockerfile",
+    "added": 16,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/cmd/knovra/main.go",
+    "added": 1962,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/go.mod",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/go.sum",
+    "added": 3,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/config/config.go",
+    "added": 34,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/conversation/client.go",
+    "added": 159,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/daemon/server.go",
+    "added": 101,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/daemon/server_test.go",
+    "added": 52,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/decision/client.go",
+    "added": 193,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/decision/decision_test.go",
+    "added": 185,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/decision/models.go",
+    "added": 104,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/decision/parser.go",
+    "added": 221,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/events/client.go",
+    "added": 125,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/events/events_test.go",
+    "added": 91,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/events/models.go",
+    "added": 72,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/git/client.go",
+    "added": 140,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/git/extractor.go",
+    "added": 307,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/git/git_test.go",
+    "added": 76,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/git/models.go",
+    "added": 71,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/builder.go",
+    "added": 234,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/client.go",
+    "added": 116,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/cypher.go",
+    "added": 108,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/graph_test.go",
+    "added": 81,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/models.go",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/impact/analyzer.go",
+    "added": 483,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/impact/impact_test.go",
+    "added": 264,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/impact/models.go",
+    "added": 90,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/detector.go",
+    "added": 396,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/detector_test.go",
+    "added": 103,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/ignore.go",
+    "added": 121,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/metadata.go",
+    "added": 69,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/store.go",
+    "added": 183,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/mcp/mcp_test.go",
+    "added": 156,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/mcp/protocol.go",
+    "added": 70,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/mcp/server.go",
+    "added": 350,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/planner/client.go",
+    "added": 91,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/planner/models.go",
+    "added": 48,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/planner/planner_test.go",
+    "added": 87,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/semantic/client.go",
+    "added": 114,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/semantic/indexer.go",
+    "added": 212,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/semantic/models.go",
+    "added": 86,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/semantic/semantic_test.go",
+    "added": 173,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/watcher/fs_watcher.go",
+    "added": 142,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/watcher/git_watcher.go",
+    "added": 65,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/watcher/hash_cache.go",
+    "added": 129,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/watcher/invalidator.go",
+    "added": 94,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/watcher/models.go",
+    "added": 61,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/watcher/watcher_test.go",
+    "added": 192,
+    "removed": 0
+   },
+   {
+    "path": "tools/create-design-skills.mjs",
+    "added": 27,
+    "removed": 0
+   },
+   {
+    "path": "tools/save-design-references.mjs",
+    "added": 10,
+    "removed": 0
+   },
+   {
+    "path": "tools/scan-secrets.mjs",
+    "added": 401,
+    "removed": 0
+   },
+   {
+    "path": "tools/seed-project-memory.mjs",
+    "added": 21,
+    "removed": 0
+   },
+   {
+    "path": "tsconfig.base.json",
+    "added": 0,
+    "removed": 17
+   },
+   {
+    "path": "tsconfig.json",
+    "added": 0,
+    "removed": 8
+   },
+   {
+    "path": "vitest.config.ts",
+    "added": 0,
+    "removed": 8
+   }
+  ]
+ },
+ {
+  "hash": "041d99a26f83ab721d844fba8ab1972f1db0699e",
+  "shortHash": "041d99a",
+  "author": "akshaykumar33",
+  "date": "2026-10-11T00:14:34+05:30",
+  "subject": "docs(voice): record phase 04 status, privacy and follow-ups",
+  "body": "CLAUDE.md, the env example and docs/privacy.md describe voice. The\nphase file lists what was delivered and moves team ambience and a\nmeeting room video grid to Phase 05; the roadmap shows the gate met\nexcept the two-machine manual check.",
+  "files": [
+   {
+    "path": "CLAUDE.md",
+    "added": 7,
+    "removed": 2
+   },
+   {
+    "path": "docs/privacy.md",
+    "added": 3,
+    "removed": 1
+   },
+   {
+    "path": "docs/roadmap/README.md",
+    "added": 2,
+    "removed": 2
+   },
+   {
+    "path": "docs/roadmap/phases/04-proximity-voice.md",
+    "added": 12,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "7def7c8c07e36ae0fa860dd628647f227c722b5c",
+  "shortHash": "7def7c8",
+  "author": "akshaykumar33",
+  "date": "2026-10-11T00:14:28+05:30",
+  "subject": "test(e2e): run a real livekit server for voice tests",
+  "body": "scripts/get-livekit.mjs downloads the pinned livekit-server 1.13.9 and\nchecks its SHA-256 before extracting it into .tools/, and\nrun-livekit.mjs starts it in dev mode for npm run dev:voice and the\ne2e suite. Browsers get fake microphones and cameras. New tests prove\naudio connects within a second of walking into range, stops within a\nsecond of leaving, never connects to someone focusing, and that a\nblocked microphone shows a clear message.",
+  "files": [
+   {
+    "path": ".gitignore",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "e2e/presence.spec.ts",
+    "added": 2,
+    "removed": 2
+   },
+   {
+    "path": "e2e/voice.spec.ts",
+    "added": 117,
+    "removed": 0
+   },
+   {
+    "path": "package.json",
+    "added": 2,
+    "removed": 1
+   },
+   {
+    "path": "playwright.config.ts",
+    "added": 21,
+    "removed": 1
+   },
+   {
+    "path": "scripts/get-livekit.mjs",
+    "added": 53,
+    "removed": 0
+   },
+   {
+    "path": "scripts/run-livekit.mjs",
+    "added": 10,
+    "removed": 0
+   },
+   {
+    "path": "tsconfig.json",
+    "added": 4,
+    "removed": 1
+   }
+  ]
+ },
+ {
+  "hash": "0558f3fbe63beba7af93427aa7318eec3460ff40",
+  "shortHash": "0558f3f",
+  "author": "akshaykumar33",
+  "date": "2026-10-11T00:14:17+05:30",
+  "subject": "feat(web): add proximity voice, video bubbles and screen share",
+  "body": "Turning voice on joins the floor's LiveKit room once; every 150 ms the\nproximity rules decide whose audio and camera to subscribe to and at\nwhat volume, and your mic stays muted while nobody is near. Adds mute,\npush-to-talk, a microphone picker, speaking indicators, camera bubbles\nabove nearby avatars, screen sharing inside the meeting room and clear\nmessages when the browser blocks the mic. LiveKit loads only with the\n3D office. Walking to a person now follows them until you arrive.",
+  "files": [
+   {
+    "path": "apps/web/package.json",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/api.ts",
+    "added": 2,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/hud/Hud.tsx",
+    "added": 28,
+    "removed": 17
+   },
+   {
+    "path": "apps/web/src/hud/Voice.tsx",
+    "added": 134,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/state.ts",
+    "added": 63,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/styles.css",
+    "added": 65,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/voice.ts",
+    "added": 203,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/world/Avatar.tsx",
+    "added": 4,
+    "removed": 2
+   },
+   {
+    "path": "apps/web/src/world/Office.tsx",
+    "added": 5,
+    "removed": 1
+   },
+   {
+    "path": "apps/web/src/world/People.tsx",
+    "added": 21,
+    "removed": 6
+   }
+  ]
+ },
+ {
+  "hash": "b2aefbc7d2b79bfe6b1991661305f52c730751b6",
+  "shortHash": "b2aefbc",
+  "author": "akshaykumar33",
+  "date": "2026-10-11T00:14:12+05:30",
+  "subject": "feat(server): issue livekit voice tokens per floor",
+  "body": "POST /api/v1/orgs/:orgId/voice-token returns a two-hour LiveKit token\nfor the member's own floor room, with their user id as identity so\nvoice lines up with presence. Only microphone, camera and screen share\nmay be published, data messages are off, and production refuses to\nstart without real LiveKit keys.",
+  "files": [
+   {
+    "path": "apps/server/.env.example",
+    "added": 4,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/package.json",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/app.test.ts",
+    "added": 44,
+    "removed": 1
+   },
+   {
+    "path": "apps/server/src/app.ts",
+    "added": 2,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/config.ts",
+    "added": 17,
+    "removed": 2
+   },
+   {
+    "path": "apps/server/src/routes/voice.ts",
+    "added": 35,
+    "removed": 0
+   },
+   {
+    "path": "package-lock.json",
+    "added": 167,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "c83fd894a387f6634afd3298b0ec02549acd2b27",
+  "shortHash": "c83fd89",
+  "author": "akshaykumar33",
+  "date": "2026-10-11T00:14:07+05:30",
+  "subject": "feat(shared): add proximity voice rules",
+  "body": "voiceTargets decides whose audio you receive: same side of the meeting\nroom walls, nobody focusing or away, and within range with hysteresis\n(start at 3.2 m, stop past 4.0 m) so standing at the edge doesn't\nflicker. voiceVolume fades speech with distance.",
+  "files": [
+   {
+    "path": "packages/shared/src/index.ts",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/voice.test.ts",
+    "added": 56,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/voice.ts",
+    "added": 43,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "c4b3a751bb0f851313068736a33e18cea3f542fa",
+  "shortHash": "c4b3a75",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T23:47:20+05:30",
+  "subject": "docs(spike): record livekit proximity voice trial and go decision",
+  "body": "Ran the official livekit-server v1.13.9 locally with 4, 10 and 30\nbrowser participants subscribing only to people within 3.2 m.\nSubscriptions matched voice range exactly, re-subscribing took about\n50 ms and the server used half a core at 30 people. Decision: go, with\none voice room per floor joined on arrival, mic muted when nobody is in\nrange, and self-hosting to avoid per-minute cost for an always-on\noffice. Marks Phase 03 done in the roadmap.",
+  "files": [
+   {
+    "path": "docs/roadmap/README.md",
+    "added": 43,
+    "removed": 42
+   },
+   {
+    "path": "docs/spikes/livekit-spatial.md",
+    "added": 68,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "598c0c571350023865d51be2a658170b9e69c878",
+  "shortHash": "598c0c5",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T20:37:44+05:30",
+  "subject": "docs(perf): record phase 03 load, latency and fps results",
+  "body": "Adds the 60-bot load script and a visible-window fps measurement, the\nmeasured results (tick p95 3.2 ms, 102 ms move latency, 52-56 fps with\n60 colleagues), and updates CLAUDE.md and the roadmap: Phase 02 done,\nPhase 03 gate met except the LiveKit spike, the WebSocket and shadow\ndecisions, and the 60-avatar assumption closed.",
+  "files": [
+   {
+    "path": "CLAUDE.md",
+    "added": 6,
+    "removed": 1
+   },
+   {
+    "path": "docs/perf/phase-03-presence.md",
+    "added": 51,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/README.md",
+    "added": 35,
+    "removed": 33
+   },
+   {
+    "path": "package.json",
+    "added": 3,
+    "removed": 1
+   },
+   {
+    "path": "scripts/load-presence.mjs",
+    "added": 94,
+    "removed": 0
+   },
+   {
+    "path": "scripts/measure-fps.mjs",
+    "added": 50,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "baadd3b55425b201b8c486e2ded5c2fdca32617f",
+  "shortHash": "baadd3b",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T20:37:37+05:30",
+  "subject": "feat(web): show colleagues live on the floor",
+  "body": "The floor connects to /realtime when it opens, reconnecting with\njittered backoff, and sends the player's position at 10 Hz when it\nchanges. Colleagues who are connected are drawn from the server's\nsnapshots, 120 ms in the past and interpolated, so motion stays smooth\nthrough jitter. The people list marks who is offline, status changes go\nover the live connection, and someone new joining triggers a refetch.\n?demo=1 keeps the simulated colleagues. To hold 50 fps with 60 people\non an integrated GPU, hair and feet no longer cast shadows, soft shadows\nuse 6 samples and the per-frame contact shadow pass is gone. A new e2e\nruns two browsers that see each other move, focus, talk and leave.",
+  "files": [
+   {
+    "path": "apps/web/src/App.tsx",
+    "added": 6,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/hud/Hud.tsx",
+    "added": 27,
+    "removed": 4
+   },
+   {
+    "path": "apps/web/src/realtime.ts",
+    "added": 160,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/state.ts",
+    "added": 40,
+    "removed": 1
+   },
+   {
+    "path": "apps/web/src/world/Avatar.tsx",
+    "added": 2,
+    "removed": 2
+   },
+   {
+    "path": "apps/web/src/world/Office.tsx",
+    "added": 11,
+    "removed": 3
+   },
+   {
+    "path": "apps/web/src/world/People.tsx",
+    "added": 67,
+    "removed": 1
+   },
+   {
+    "path": "apps/web/vite.config.ts",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "e2e/account.spec.ts",
+    "added": 8,
+    "removed": 3
+   },
+   {
+    "path": "e2e/floor.spec.ts",
+    "added": 5,
+    "removed": 1
+   },
+   {
+    "path": "e2e/presence.spec.ts",
+    "added": 78,
+    "removed": 0
+   },
+   {
+    "path": "playwright.config.ts",
+    "added": 2,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "bbd2537134d881ba6fbf161d3b76ee54acf38e63",
+  "shortHash": "bbd2537",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T20:37:05+05:30",
+  "subject": "feat(server): add live floor rooms over websockets",
+  "body": "/realtime upgrades only for a signed-in member of the requested org\nwhose Origin is the app's own, which blocks cross-site WebSocket\nhijacking. Each org floor is one room: the server checks every move,\nsends 10 Hz delta snapshots serialised once per tick, relays and saves\nstatus changes, rate limits clients and caps payloads, and keeps people\non the floor for a 30 s grace period after a dropped connection.\nPositions are never stored. A non-production /debug/realtime endpoint\nreports tick time percentiles for load tests.",
+  "files": [
+   {
+    "path": "apps/server/package.json",
+    "added": 3,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/app.ts",
+    "added": 2,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/config.ts",
+    "added": 2,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/realtime/realtime.test.ts",
+    "added": 155,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/realtime/room.ts",
+    "added": 167,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/realtime/routes.ts",
+    "added": 81,
+    "removed": 0
+   },
+   {
+    "path": "package-lock.json",
+    "added": 152,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "500fcba887c7a31376163cad3df42d4c4e7bca77",
+  "shortHash": "500fcba",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T20:36:56+05:30",
+  "subject": "feat(shared): add live presence protocol and move check",
+  "body": "Zod schemas for every client and server presence message, so both\nsides drop anything malformed, plus acceptMove: a move is valid only\nwhen the spot is walkable and no farther than walking speed allows\nsince the last accepted move.",
+  "files": [
+   {
+    "path": "packages/shared/src/index.ts",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/realtime.test.ts",
+    "added": 34,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/realtime.ts",
+    "added": 60,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "1a1f3ff4d5056394180aa04f76f346644b55d619",
+  "shortHash": "1a1f3ff",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:55:15+05:30",
+  "subject": "docs(privacy): list stored data and update phase 02 status",
+  "body": "docs/privacy.md lists every stored field, what is never collected and\nretention. CLAUDE.md and the README describe the server, database and\nlocal setup. The roadmap marks Phase 01 done and Phase 02 gate met,\nand records the PGlite and development sign-in decisions and the\nuntested real-provider sign-in as a risk.",
+  "files": [
+   {
+    "path": "CLAUDE.md",
+    "added": 14,
+    "removed": 5
+   },
+   {
+    "path": "README.md",
+    "added": 7,
+    "removed": 3
+   },
+   {
+    "path": "docs/privacy.md",
+    "added": 42,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/README.md",
+    "added": 27,
+    "removed": 23
+   }
+  ]
+ },
+ {
+  "hash": "c7d480e300d9a28b35a9d476ebddc8e83b9dedc7",
+  "shortHash": "c7d480e",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:55:08+05:30",
+  "subject": "feat(web): add sign-in, onboarding and floor from the api",
+  "body": "The app now opens on a sign-in screen, walks new members through\npicking an avatar, team and work mode, then loads the floor, people and\nstatuses from /api/v1. Status changes save to the server optimistically\nand roll back with a message on failure. Invite links are accepted\nafter sign-in. The 3D scene is lazy-loaded behind these screens, and\ndemo seed data in the web app is removed. The e2e suite runs the real\nAPI on an in-memory database next to the web app.",
+  "files": [
+   {
+    "path": "apps/web/package.json",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/App.tsx",
+    "added": 89,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/api.ts",
+    "added": 72,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/hud/Hud.tsx",
+    "added": 22,
+    "removed": 16
+   },
+   {
+    "path": "apps/web/src/screens/Onboarding.tsx",
+    "added": 148,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/screens/SignIn.tsx",
+    "added": 104,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/state.ts",
+    "added": 40,
+    "removed": 6
+   },
+   {
+    "path": "apps/web/src/styles.css",
+    "added": 186,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/world/Office.tsx",
+    "added": 5,
+    "removed": 5
+   },
+   {
+    "path": "apps/web/src/world/People.tsx",
+    "added": 20,
+    "removed": 14
+   },
+   {
+    "path": "apps/web/vite.config.ts",
+    "added": 10,
+    "removed": 0
+   },
+   {
+    "path": "e2e/account.spec.ts",
+    "added": 35,
+    "removed": 0
+   },
+   {
+    "path": "e2e/floor.spec.ts",
+    "added": 7,
+    "removed": 24
+   },
+   {
+    "path": "e2e/helpers.ts",
+    "added": 24,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/layout.ts",
+    "added": 2,
+    "removed": 1
+   },
+   {
+    "path": "packages/shared/src/pathfinding.test.ts",
+    "added": 2,
+    "removed": 2
+   },
+   {
+    "path": "playwright.config.ts",
+    "added": 31,
+    "removed": 8
+   }
+  ]
+ },
+ {
+  "hash": "6ae9f6bd20dad0f5be0144dce36bc650832e0e83",
+  "shortHash": "6ae9f6b",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:54:53+05:30",
+  "subject": "feat(server): add sign-in, sessions and org-scoped api",
+  "body": "OIDC sign-in (Google, Microsoft) with PKCE, state and nonce, plus a\ndevelopment email sign-in that is off in production. Sessions use\n256-bit tokens stored as SHA-256 hashes in HttpOnly SameSite=Lax\ncookies. /api/v1 serves me, the floor, profile updates, invites and\ninvite acceptance. One requireMember check guards every org route and\nanswers 404 to non-members. Mutations need a CSRF header and same\norigin; helmet headers and rate limits are on. API tests cover org\nisolation, role checks, desk races, invite reuse and logout.",
+  "files": [
+   {
+    "path": "apps/server/.env.example",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/app.test.ts",
+    "added": 198,
+    "removed": 5
+   },
+   {
+    "path": "apps/server/src/app.ts",
+    "added": 34,
+    "removed": 2
+   },
+   {
+    "path": "apps/server/src/auth/routes.ts",
+    "added": 131,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/auth/sessions.ts",
+    "added": 45,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/auth/tokens.ts",
+    "added": 7,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/auth/users.ts",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/config.ts",
+    "added": 38,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/http/access.ts",
+    "added": 30,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/http/errors.ts",
+    "added": 44,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/main.ts",
+    "added": 18,
+    "removed": 6
+   },
+   {
+    "path": "apps/server/src/routes/api.ts",
+    "added": 238,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "fdd4afb9f940b803aa3e96e4237b2f314174d246",
+  "shortHash": "fdd4afb",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:54:46+05:30",
+  "subject": "feat(server): add postgres schema, migrations and demo seed",
+  "body": "Drizzle schema for organisations, users, sessions, teams, memberships,\nbuildings, floors, leases, versioned floor layouts, desk assignments\nand invites, with indexed foreign keys. The client opens real Postgres\nfrom a postgres:// URL or PGlite otherwise, so development and tests\nneed no Docker. db:migrate and db:seed create the Northgate demo office;\nthe seed is idempotent.",
+  "files": [
+   {
+    "path": ".gitignore",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/drizzle.config.ts",
+    "added": 7,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/drizzle/0000_init.sql",
+    "added": 133,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/drizzle/meta/0000_snapshot.json",
+    "added": 972,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/drizzle/meta/_journal.json",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/package.json",
+    "added": 15,
+    "removed": 3
+   },
+   {
+    "path": "apps/server/src/db/cli.ts",
+    "added": 11,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/db/client.ts",
+    "added": 46,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/db/schema.ts",
+    "added": 193,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/db/seed.ts",
+    "added": 189,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/dev/seed.ts",
+    "added": 0,
+    "removed": 139
+   },
+   {
+    "path": "apps/web/src/{App.tsx => world/Office.tsx}",
+    "added": 0,
+    "removed": 0
+   },
+   {
+    "path": "package-lock.json",
+    "added": 1324,
+    "removed": 1
+   },
+   {
+    "path": "package.json",
+    "added": 3,
+    "removed": 1
+   }
+  ]
+ },
+ {
+  "hash": "c5a9c1d9546f5b2cdbbb8cccb71bf08c58edfedb",
+  "shortHash": "c5a9c1d",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:32:24+05:30",
+  "subject": "test(e2e): focus the page before pressing movement keys",
+  "body": "",
+  "files": [
+   {
+    "path": "e2e/floor.spec.ts",
+    "added": 2,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "7e26a062d3fbfac93e22d4eaee8a079359160762",
+  "shortHash": "7e26a06",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:29:59+05:30",
+  "subject": "fix(web): keep walking speed independent of frame rate",
+  "body": "The player step was clamped to 50 ms per frame, so on slow devices or\nsoftware WebGL the avatar crawled (CI's runner moved it under 0.5 m in\n0.8 s). Long frames are now split into 50 ms sub-steps, which keeps\nspeed constant and still prevents jumping through walls. The e2e tests\npoll for the outcome instead of sleeping a fixed time.",
+  "files": [
+   {
+    "path": "apps/web/src/world/People.tsx",
+    "added": 38,
+    "removed": 20
+   },
+   {
+    "path": "e2e/floor.spec.ts",
+    "added": 11,
+    "removed": 8
+   }
+  ]
+ },
+ {
+  "hash": "f3d259509832258984d0353ac713d4a0e172e248",
+  "shortHash": "f3d2595",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:25:38+05:30",
+  "subject": "ci(repo): add lint, format, budget and ci gates",
+  "body": "ESLint, Prettier, editorconfig and LF line endings, a lint-staged\npre-commit hook, an initial JS budget of 350 KB gzip, and a GitHub\nActions workflow that runs lint, format, typecheck, unit tests, build,\nbudget and Playwright on every pull request. CLAUDE.md and the roadmap\ndescribe the new layout and Phase 01 status.",
+  "files": [
+   {
+    "path": ".editorconfig",
+    "added": 12,
+    "removed": 0
+   },
+   {
+    "path": ".gitattributes",
+    "added": 4,
+    "removed": 0
+   },
+   {
+    "path": ".github/workflows/ci.yml",
+    "added": 36,
+    "removed": 0
+   },
+   {
+    "path": ".prettierignore",
+    "added": 6,
+    "removed": 0
+   },
+   {
+    "path": ".prettierrc.json",
+    "added": 6,
+    "removed": 0
+   },
+   {
+    "path": "CLAUDE.md",
+    "added": 28,
+    "removed": 10
+   },
+   {
+    "path": "docs/roadmap/README.md",
+    "added": 47,
+    "removed": 46
+   },
+   {
+    "path": "docs/roadmap/phases/00-floor-prototype.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/01-foundation.md",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/02-accounts-and-data.md",
+    "added": 6,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/03-realtime-presence.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/04-proximity-voice.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/05-rooms-and-etiquette.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/06-office-designer.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/07-buildings-and-campus.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/08-hybrid-bridge.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/09-feels-like-home.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/10-mobile-and-performance.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/11-production-and-beta.md",
+    "added": 4,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/12-map-arrival.md",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "eslint.config.js",
+    "added": 23,
+    "removed": 0
+   },
+   {
+    "path": "scripts/check-budget.mjs",
+    "added": 27,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "ff609955b2067141f74a37952826880561f3763c",
+  "shortHash": "ff60995",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:25:32+05:30",
+  "subject": "test(repo): add unit and end-to-end suites",
+  "body": "Vitest covers the shared rules: rectangles and zones, the layout\nschema, collision and wall sliding, pathfinding (including the closed\nmeeting room door), proximity through walls and the knock states, plus\nthe server health route. Playwright drives the real floor in Chromium\nwith software WebGL: HUD renders, W moves the player, walking to Lena\nopens a conversation, and Focus replaces it.",
+  "files": [
+   {
+    "path": "apps/server/src/app.test.ts",
+    "added": 10,
+    "removed": 0
+   },
+   {
+    "path": "e2e/floor.spec.ts",
+    "added": 52,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/knock.test.ts",
+    "added": 23,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/layout.test.ts",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/movement.test.ts",
+    "added": 42,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/pathfinding.test.ts",
+    "added": 47,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/proximity.test.ts",
+    "added": 33,
+    "removed": 0
+   },
+   {
+    "path": "playwright.config.ts",
+    "added": 21,
+    "removed": 0
+   },
+   {
+    "path": "vitest.config.ts",
+    "added": 8,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "30092c230cf75e22f3179c6f88dbfc88320a41c0",
+  "shortHash": "30092c2",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:25:16+05:30",
+  "subject": "build(repo): restructure into npm workspaces with shared logic",
+  "body": "Moves the web app to apps/web, adds a Fastify skeleton in apps/server\nand a packages/shared library. Collision, room membership, proximity\nand knock state move out of the React components into pure shared\nfunctions, the floor plan gets a zod schema, and demo colleagues move\nto apps/web/src/dev/seed.ts. Walk-to now follows an A* route around\nfurniture instead of a straight line that stalled on the reception\ndesk. three and the R3F stack are split into their own chunks.",
+  "files": [
+   {
+    "path": ".gitignore",
+    "added": 3,
+    "removed": 0
+   },
+   {
+    "path": "README.md",
+    "added": 2,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/package.json",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/app.ts",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/src/main.ts",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "apps/server/tsconfig.json",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "index.html => apps/web/index.html",
+    "added": 4,
+    "removed": 1
+   },
+   {
+    "path": "apps/web/package.json",
+    "added": 27,
+    "removed": 0
+   },
+   {
+    "path": "{src => apps/web/src}/App.tsx",
+    "added": 1,
+    "removed": 1
+   },
+   {
+    "path": "apps/web/src/dev/seed.ts",
+    "added": 139,
+    "removed": 0
+   },
+   {
+    "path": "{src => apps/web/src}/hud/Hud.tsx",
+    "added": 131,
+    "removed": 49
+   },
+   {
+    "path": "{src => apps/web/src}/main.tsx",
+    "added": 0,
+    "removed": 0
+   },
+   {
+    "path": "{src => apps/web/src}/state.ts",
+    "added": 21,
+    "removed": 6
+   },
+   {
+    "path": "apps/web/src/styles.css",
+    "added": 428,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/src/vite-env.d.ts",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "{src => apps/web/src}/world/Avatar.tsx",
+    "added": 6,
+    "removed": 2
+   },
+   {
+    "path": "{src => apps/web/src}/world/Floor.tsx",
+    "added": 69,
+    "removed": 24
+   },
+   {
+    "path": "{src => apps/web/src}/world/People.tsx",
+    "added": 99,
+    "removed": 59
+   },
+   {
+    "path": "apps/web/tsconfig.json",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/vite.config.ts",
+    "added": 19,
+    "removed": 0
+   },
+   {
+    "path": "package-lock.json",
+    "added": 4598,
+    "removed": 1461
+   },
+   {
+    "path": "package.json",
+    "added": 44,
+    "removed": 26
+   },
+   {
+    "path": "packages/shared/package.json",
+    "added": 12,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/index.ts",
+    "added": 5,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/knock.ts",
+    "added": 23,
+    "removed": 0
+   },
+   {
+    "path": "{src/world => packages/shared/src}/layout.ts",
+    "added": 69,
+    "removed": 22
+   },
+   {
+    "path": "packages/shared/src/movement.ts",
+    "added": 24,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/pathfinding.ts",
+    "added": 100,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/src/proximity.ts",
+    "added": 29,
+    "removed": 0
+   },
+   {
+    "path": "packages/shared/tsconfig.json",
+    "added": 4,
+    "removed": 0
+   },
+   {
+    "path": "src/styles.css",
+    "added": 0,
+    "removed": 109
+   },
+   {
+    "path": "tsconfig.base.json",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "tsconfig.json",
+    "added": 3,
+    "removed": 14
+   },
+   {
+    "path": "vite.config.ts",
+    "added": 0,
+    "removed": 4
+   }
+  ]
+ },
+ {
+  "hash": "026cca6ba7dfa504bd365dee19d2581a04123648",
+  "shortHash": "026cca6",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T19:07:12+05:30",
+  "subject": "docs(roadmap): add phased delivery plan with exit gates and prompts",
+  "body": "Thirteen phases from the floor prototype to production beta, each with\nscope, a runnable exit gate and a ready-to-run prompt. Includes the\nverified baseline, critical path, external dependencies, RAID log,\ndecision log and standing rules every phase prompt follows.",
+  "files": [
+   {
+    "path": "docs/roadmap/PROMPT_RULES.md",
+    "added": 30,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/README.md",
+    "added": 94,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/00-floor-prototype.md",
+    "added": 28,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/01-foundation.md",
+    "added": 59,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/02-accounts-and-data.md",
+    "added": 53,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/03-realtime-presence.md",
+    "added": 47,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/04-proximity-voice.md",
+    "added": 45,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/05-rooms-and-etiquette.md",
+    "added": 46,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/06-office-designer.md",
+    "added": 52,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/07-buildings-and-campus.md",
+    "added": 45,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/08-hybrid-bridge.md",
+    "added": 38,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/09-feels-like-home.md",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/10-mobile-and-performance.md",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/11-production-and-beta.md",
+    "added": 45,
+    "removed": 0
+   },
+   {
+    "path": "docs/roadmap/phases/12-map-arrival.md",
+    "added": 41,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "57eb947f58779f09df6a59e00f301dd8409cc67e",
+  "shortHash": "57eb947",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T15:03:49+05:30",
+  "subject": "feat(office): add phase 1 virtual office floor prototype",
+  "body": "One floor of a hub building in 3D with stylised avatars. Colleagues sit\nat team pods, take coffee trips and hold a meeting in a glass room. The\nplayer walks with WASD or click-to-move, opens a simulated voice\nconversation by walking up to someone, can knock to enter the meeting\nroom, leave notes for focusing people and set their own status.",
+  "files": [
+   {
+    "path": ".gitignore",
+    "added": 5,
+    "removed": 76
+   },
+   {
+    "path": "CLAUDE.md",
+    "added": 25,
+    "removed": 0
+   },
+   {
+    "path": "README.md",
+    "added": 22,
+    "removed": 105
+   },
+   {
+    "path": "index.html",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "package-lock.json",
+    "added": 2604,
+    "removed": 0
+   },
+   {
+    "path": "src/App.tsx",
+    "added": 40,
+    "removed": 0
+   },
+   {
+    "path": "src/hud/Hud.tsx",
+    "added": 208,
+    "removed": 0
+   },
+   {
+    "path": "src/main.tsx",
+    "added": 10,
+    "removed": 0
+   },
+   {
+    "path": "src/state.ts",
+    "added": 58,
+    "removed": 0
+   },
+   {
+    "path": "src/styles.css",
+    "added": 109,
+    "removed": 0
+   },
+   {
+    "path": "src/world/Avatar.tsx",
+    "added": 105,
+    "removed": 0
+   },
+   {
+    "path": "src/world/Floor.tsx",
+    "added": 214,
+    "removed": 0
+   },
+   {
+    "path": "src/world/People.tsx",
+    "added": 211,
+    "removed": 0
+   },
+   {
+    "path": "src/world/layout.ts",
+    "added": 100,
+    "removed": 0
+   },
+   {
+    "path": "tsconfig.json",
+    "added": 16,
+    "removed": 0
+   },
+   {
+    "path": "vite.config.ts",
+    "added": 4,
+    "removed": 0
+   }
+  ]
+ },
+ {
+  "hash": "9877143e0c7bb76ec706bc163e1c603687795565",
+  "shortHash": "9877143",
+  "author": "akshaykumar33",
+  "date": "2026-10-10T15:03:49+05:30",
+  "subject": "chore(repo): remove knovra v1 codebase for the virtual office restart",
+  "body": "The developer-tools product is archived at tag archive/knovra-v1. The\nrepository restarts as Knovra Office, a virtual office for remote and\nhybrid teams, so the old apps, services, packages and docs are removed.",
+  "files": [
+   {
+    "path": ".env.example",
+    "added": 0,
+    "removed": 74
+   },
+   {
+    "path": ".github/workflows/ci.yml",
+    "added": 0,
+    "removed": 126
+   },
+   {
+    "path": "KNOVRA.yaml.example",
+    "added": 0,
+    "removed": 40
+   },
+   {
+    "path": "PROMPT_INDEX.md",
+    "added": 0,
+    "removed": 69
+   },
+   {
+    "path": "ROADMAP.md",
+    "added": 0,
+    "removed": 89
+   },
+   {
+    "path": "agents/CLAUDE.md",
+    "added": 0,
+    "removed": 24
+   },
+   {
+    "path": "agents/CODEX.md",
+    "added": 0,
+    "removed": 26
+   },
+   {
+    "path": "agents/GENERIC_AGENT.md",
+    "added": 0,
+    "removed": 42
+   },
+   {
+    "path": "apps/api/Dockerfile",
+    "added": 0,
+    "removed": 24
+   },
+   {
+    "path": "apps/api/package.json",
+    "added": 0,
+    "removed": 28
+   },
+   {
+    "path": "apps/api/src/app.module.ts",
+    "added": 0,
+    "removed": 10
+   },
+   {
+    "path": "apps/api/src/health/health.controller.ts",
+    "added": 0,
+    "removed": 13
+   },
+   {
+    "path": "apps/api/src/health/health.service.ts",
+    "added": 0,
+    "removed": 22
+   },
+   {
+    "path": "apps/api/src/main.ts",
+    "added": 0,
+    "removed": 11
+   },
+   {
+    "path": "apps/api/tsconfig.json",
+    "added": 0,
+    "removed": 22
+   },
+   {
+    "path": "apps/web/Dockerfile",
+    "added": 0,
+    "removed": 26
+   },
+   {
+    "path": "apps/web/app/api/health/route.ts",
+    "added": 0,
+    "removed": 14
+   },
+   {
+    "path": "apps/web/app/globals.css",
+    "added": 0,
+    "removed": 72
+   },
+   {
+    "path": "apps/web/app/layout.tsx",
+    "added": 0,
+    "removed": 19
+   },
+   {
+    "path": "apps/web/app/page.tsx",
+    "added": 0,
+    "removed": 158
+   },
+   {
+    "path": "apps/web/next.config.js",
+    "added": 0,
+    "removed": 7
+   },
+   {
+    "path": "apps/web/package.json",
+    "added": 0,
+    "removed": 26
+   },
+   {
+    "path": "apps/web/public/README.md",
+    "added": 0,
+    "removed": 1
+   },
+   {
+    "path": "apps/web/tsconfig.json",
+    "added": 0,
+    "removed": 26
+   },
+   {
+    "path": "docs/ARCHITECTURE.md",
+    "added": 0,
+    "removed": 154
+   },
+   {
+    "path": "docs/GIT_RULES.md",
+    "added": 0,
+    "removed": 167
+   },
+   {
+    "path": "docs/PRODUCT.md",
+    "added": 0,
+    "removed": 67
+   },
+   {
+    "path": "graph/queries.cypher",
+    "added": 0,
+    "removed": 32
+   },
+   {
+    "path": "graph/schema.cypher",
+    "added": 0,
+    "removed": 30
+   },
+   {
+    "path": "infra/docker/docker-compose.yml",
+    "added": 0,
+    "removed": 132
+   },
+   {
+    "path": "infra/docker/init-postgres.sql",
+    "added": 0,
+    "removed": 9
+   },
+   {
+    "path": "infra/terraform/main.tf",
+    "added": 0,
+    "removed": 14
+   },
+   {
+    "path": "infra/terraform/variables.tf",
+    "added": 0,
+    "removed": 17
+   },
+   {
+    "path": "package.json",
+    "added": 32,
+    "removed": 29
+   },
+   {
+    "path": "packages/config/package.json",
+    "added": 0,
+    "removed": 15
+   },
+   {
+    "path": "packages/config/src/index.ts",
+    "added": 0,
+    "removed": 1
+   },
+   {
+    "path": "packages/config/src/schema.ts",
+    "added": 0,
+    "removed": 44
+   },
+   {
+    "path": "packages/config/tsconfig.json",
+    "added": 0,
+    "removed": 17
+   },
+   {
+    "path": "packages/contracts/package.json",
+    "added": 0,
+    "removed": 15
+   },
+   {
+    "path": "packages/contracts/proto/service.proto",
+    "added": 0,
+    "removed": 37
+   },
+   {
+    "path": "packages/contracts/src/context.ts",
+    "added": 0,
+    "removed": 38
+   },
+   {
+    "path": "packages/contracts/src/events.ts",
+    "added": 0,
+    "removed": 26
+   },
+   {
+    "path": "packages/contracts/src/health.ts",
+    "added": 0,
+    "removed": 14
+   },
+   {
+    "path": "packages/contracts/src/index.ts",
+    "added": 0,
+    "removed": 3
+   },
+   {
+    "path": "packages/contracts/tsconfig.json",
+    "added": 0,
+    "removed": 17
+   },
+   {
+    "path": "packages/mcp/package.json",
+    "added": 0,
+    "removed": 14
+   },
+   {
+    "path": "packages/mcp/src/index.ts",
+    "added": 0,
+    "removed": 1
+   },
+   {
+    "path": "packages/mcp/src/types.ts",
+    "added": 0,
+    "removed": 50
+   },
+   {
+    "path": "packages/mcp/tsconfig.json",
+    "added": 0,
+    "removed": 17
+   },
+   {
+    "path": "phases/01_FOUNDATION.md",
+    "added": 0,
+    "removed": 64
+   },
+   {
+    "path": "phases/02_PROJECT_INGESTION.md",
+    "added": 0,
+    "removed": 44
+   },
+   {
+    "path": "phases/03_CODE_INTELLIGENCE.md",
+    "added": 0,
+    "removed": 53
+   },
+   {
+    "path": "phases/04_CONTEXT_GRAPH.md",
+    "added": 0,
+    "removed": 68
+   },
+   {
+    "path": "phases/05_SEMANTIC_MEMORY.md",
+    "added": 0,
+    "removed": 41
+   },
+   {
+    "path": "phases/06_DECISION_MEMORY.md",
+    "added": 0,
+    "removed": 39
+   },
+   {
+    "path": "phases/07_CONVERSATION_GIT_MEMORY.md",
+    "added": 0,
+    "removed": 46
+   },
+   {
+    "path": "phases/08_CONTEXT_PLANNER.md",
+    "added": 0,
+    "removed": 43
+   },
+   {
+    "path": "phases/09_MCP_AGENT_GATEWAY.md",
+    "added": 0,
+    "removed": 35
+   },
+   {
+    "path": "phases/10_AGENT_EVENTS.md",
+    "added": 0,
+    "removed": 39
+   },
+   {
+    "path": "phases/11_INCREMENTAL_INDEXING.md",
+    "added": 0,
+    "removed": 32
+   },
+   {
+    "path": "phases/12_IMPACT_ANALYSIS.md",
+    "added": 0,
+    "removed": 39
+   },
+   {
+    "path": "phases/13_WEB_DASHBOARD.md",
+    "added": 0,
+    "removed": 43
+   },
+   {
+    "path": "phases/14_LOCAL_FIRST_DESKTOP.md",
+    "added": 0,
+    "removed": 29
+   },
+   {
+    "path": "phases/15_CLOUD_TEAM_SECURITY.md",
+    "added": 0,
+    "removed": 48
+   },
+   {
+    "path": "phases/16_EVALUATION_PRODUCTION.md",
+    "added": 0,
+    "removed": 41
+   },
+   {
+    "path": "prompts/00_MASTER_SYSTEM_PROMPT.md",
+    "added": 0,
+    "removed": 124
+   },
+   {
+    "path": "prompts/01_REPO_AUDIT_PROMPT.md",
+    "added": 0,
+    "removed": 31
+   },
+   {
+    "path": "prompts/02_IMPLEMENT_PHASE_PROMPT.md",
+    "added": 0,
+    "removed": 53
+   },
+   {
+    "path": "prompts/03_DEBUG_PROMPT.md",
+    "added": 0,
+    "removed": 31
+   },
+   {
+    "path": "prompts/04_REFACTOR_PROMPT.md",
+    "added": 0,
+    "removed": 33
+   },
+   {
+    "path": "quality/ARCHITECTURE_REVIEW_PROMPT.md",
+    "added": 0,
+    "removed": 32
+   },
+   {
+    "path": "quality/PERFORMANCE_REVIEW_PROMPT.md",
+    "added": 0,
+    "removed": 32
+   },
+   {
+    "path": "quality/PHASE_ACCEPTANCE_PROMPT.md",
+    "added": 0,
+    "removed": 48
+   },
+   {
+    "path": "quality/SECURITY_REVIEW_PROMPT.md",
+    "added": 0,
+    "removed": 41
+   },
+   {
+    "path": "services/code-indexer/Cargo.lock",
+    "added": 0,
+    "removed": 14
+   },
+   {
+    "path": "services/code-indexer/Cargo.toml",
+    "added": 0,
+    "removed": 13
+   },
+   {
+    "path": "services/code-indexer/Dockerfile",
+    "added": 0,
+    "removed": 15
+   },
+   {
+    "path": "services/code-indexer/crates/cli/Cargo.toml",
+    "added": 0,
+    "removed": 9
+   },
+   {
+    "path": "services/code-indexer/crates/cli/src/main.rs",
+    "added": 0,
+    "removed": 178
+   },
+   {
+    "path": "services/code-indexer/crates/core/Cargo.toml",
+    "added": 0,
+    "removed": 9
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/graph.rs",
+    "added": 0,
+    "removed": 62
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/lib.rs",
+    "added": 0,
+    "removed": 211
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/models.rs",
+    "added": 0,
+    "removed": 96
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/go.rs",
+    "added": 0,
+    "removed": 158
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/mod.rs",
+    "added": 0,
+    "removed": 41
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/python.rs",
+    "added": 0,
+    "removed": 134
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/rust.rs",
+    "added": 0,
+    "removed": 190
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/typescript.rs",
+    "added": 0,
+    "removed": 220
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/scanner.rs",
+    "added": 0,
+    "removed": 200
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/storage.rs",
+    "added": 0,
+    "removed": 88
+   },
+   {
+    "path": "services/context-engine/Dockerfile",
+    "added": 0,
+    "removed": 14
+   },
+   {
+    "path": "services/context-engine/app/config.py",
+    "added": 0,
+    "removed": 19
+   },
+   {
+    "path": "services/context-engine/app/main.py",
+    "added": 0,
+    "removed": 61
+   },
+   {
+    "path": "services/context-engine/pyproject.toml",
+    "added": 0,
+    "removed": 24
+   },
+   {
+    "path": "services/context-engine/requirements.txt",
+    "added": 0,
+    "removed": 8
+   },
+   {
+    "path": "services/context-engine/tests/test_health.py",
+    "added": 0,
+    "removed": 25
+   },
+   {
+    "path": "services/runtime/Dockerfile",
+    "added": 0,
+    "removed": 16
+   },
+   {
+    "path": "services/runtime/cmd/knovra/main.go",
+    "added": 0,
+    "removed": 342
+   },
+   {
+    "path": "services/runtime/go.mod",
+    "added": 0,
+    "removed": 3
+   },
+   {
+    "path": "services/runtime/internal/config/config.go",
+    "added": 0,
+    "removed": 34
+   },
+   {
+    "path": "services/runtime/internal/daemon/server.go",
+    "added": 0,
+    "removed": 101
+   },
+   {
+    "path": "services/runtime/internal/daemon/server_test.go",
+    "added": 0,
+    "removed": 52
+   },
+   {
+    "path": "services/runtime/internal/graph/builder.go",
+    "added": 0,
+    "removed": 234
+   },
+   {
+    "path": "services/runtime/internal/graph/client.go",
+    "added": 0,
+    "removed": 116
+   },
+   {
+    "path": "services/runtime/internal/graph/cypher.go",
+    "added": 0,
+    "removed": 108
+   },
+   {
+    "path": "services/runtime/internal/graph/graph_test.go",
+    "added": 0,
+    "removed": 81
+   },
+   {
+    "path": "services/runtime/internal/graph/models.go",
+    "added": 0,
+    "removed": 41
+   },
+   {
+    "path": "services/runtime/internal/ingest/detector.go",
+    "added": 0,
+    "removed": 396
+   },
+   {
+    "path": "services/runtime/internal/ingest/detector_test.go",
+    "added": 0,
+    "removed": 103
+   },
+   {
+    "path": "services/runtime/internal/ingest/ignore.go",
+    "added": 0,
+    "removed": 121
+   },
+   {
+    "path": "services/runtime/internal/ingest/metadata.go",
+    "added": 0,
+    "removed": 69
+   },
+   {
+    "path": "services/runtime/internal/ingest/store.go",
+    "added": 0,
+    "removed": 183
+   }
+  ]
+ },
+ {
+  "hash": "f9249367ff51cd10adb0ea852ea85d573899e276",
+  "shortHash": "f924936",
+  "author": "akshaykumar33",
+  "date": "2026-09-09T14:45:31+05:30",
+  "subject": "feat(v0): complete Milestone V0 — Understand Code (Phases 01-04)",
+  "body": "### Motivation & Context\nEstablishes the core foundation of Knovra: an open-source, local-first Code Intelligence and Context Engine for AI coding agents. This milestone delivers the foundational monorepo infrastructure, project ingestion engine, multi-language Tree-sitter AST symbol and graph indexer, and the Neo4j context property graph engine. It satisfies Milestone V0 (\"Understand Code\") with zero mock implementations, strict provenance tracking, and offline local execution.\n\n### Subsystems Affected\n- apps/api (NestJS API service scaffold)\n- apps/web (Next.js 14 dashboard scaffold)\n- services/runtime (Go CLI & runtime daemon, ingest engine, Neo4j graph client & Cypher generator)\n- services/code-indexer (Rust multi-language Tree-sitter AST parser, symbol extractor, import/call graph builder)\n- services/context-engine (FastAPI Python context engine service scaffold)\n- packages/contracts, packages/config, packages/mcp (TypeScript shared libraries & proto definitions)\n- infra/docker, infra/terraform (Docker Compose orchestration stack, PostgreSQL + pgvector, Neo4j 5, Qdrant, NATS JetStream, Redis)\n- docs/GIT_RULES.md, README.md, graph/schema.cypher, graph/queries.cypher\n\n### Detailed Changes Breakdown\n- **Phase 01 — Foundation (`infra/docker/`, `packages/`, `apps/`, `services/`)**:\n  - Polyglot monorepo scaffold with TypeScript packages (`contracts`, `config`, `mcp`), Go runtime, Rust indexer, Python context engine, NestJS API, and Next.js web app.\n  - Complete Docker Compose stack with PostgreSQL 16 + pgvector, Neo4j 5 Enterprise/Community, Qdrant, Redis 7, and NATS JetStream.\n  - CI pipeline (`.github/workflows/ci.yml`) and environment configuration (`.env.example`).\n- **Phase 02 — Project Ingestion (`services/runtime/internal/ingest/`)**:\n  - Rule-based detector for 14+ languages (Go, Rust, TS/JS, Python, Java, C/C++, etc.) and 15+ frameworks (Next.js, NestJS, FastAPI, React, Gin, Axum, etc.).\n  - High-performance gitignore/knovraignore path filter with default exclusions.\n  - CLI commands `knovra init`, `knovra add`, `knovra status`, `knovra inspect` with persistent metadata serialization to `.knovra/project.json`.\n- **Phase 03 — Code Intelligence Engine (`services/code-indexer/`)**:\n  - Rust workspace with `knovra-core` and `knovra-cli` crates using Tree-sitter parsers for TypeScript, JavaScript, Python, Go, and Rust.\n  - Deterministic SHA-256 content hasher for content-addressed symbol IDs (`<file_hash>:<symbol_name>:<kind>`).\n  - AST symbol extraction (functions, methods, structs, classes, interfaces, traits) and import/call dependency graph extraction.\n- **Phase 04 — Context Graph (`services/runtime/internal/graph/`, `graph/`)**:\n  - Neo4j property graph client supporting both direct bolt connectivity and offline deterministic Cypher batch transaction generation.\n  - Strict schema definitions (`graph/schema.cypher`) and 9 production-grade Cypher queries (`graph/queries.cypher`).\n  - Graph builder transforming AST symbols, files, imports, and calls into 169 nodes and 272 edges with 100% provenance compliance.\n- **Git Governance (`docs/GIT_RULES.md`)**:\n  - Established git branching model (`main`, `develop`, `feature/*`, `hotfix/*`), conventional commit title standards, and the Big Explanation Style commit template.\n\n### Architectural Invariants Preserved\n- [x] Invariant #1: AI agents do not own Knovra context. Knovra owns context and agents consume it.\n- [x] Invariant #2: Mandatory provenance (file_path, byte range, content hash) attached to all derived entities.\n- [x] Invariant #3: Non-destructive / supersession-aware history preserved.\n- [x] Invariant #6: Zero secret leakage in logs, embeddings, or graph properties.\n- [x] Invariant #7: Local-first offline execution capability maintained.\n\n### Verification & Test Evidence\n- Rust tree-sitter indexer test:\n  `cargo test --manifest-path services/code-indexer/Cargo.toml` -> 7 passed, 0 failed.\n- Monorepo self-indexing benchmark:\n  `knovra-core` parsed 26 files, extracted 119 symbols, built 104 edges in 476ms.\n- Go runtime tests:\n  `go test -v ./internal/ingest/... ./internal/graph/...` -> 10 passed, 0 failed.\n- Graph export verification:\n  169 nodes, 272 edges exported to `.knovra/graph_export.cypher`.\n\n### Breaking Changes & Migration\nNone. Initial foundation release.\n\n### Milestone & Phase Traceability\n- **Phase Target**: `phases/01_FOUNDATION.md`, `phases/02_PROJECT_INGESTION.md`, `phases/03_CODE_INTELLIGENCE.md`, `phases/04_CONTEXT_GRAPH.md`\n- **Milestone**: Milestone V0 (Understand Code) Complete\n- **Next Step**: Phase 05 — Semantic Memory (`phases/05_SEMANTIC_MEMORY.md`)",
+  "files": [
+   {
+    "path": ".env.example",
+    "added": 74,
+    "removed": 0
+   },
+   {
+    "path": ".github/workflows/ci.yml",
+    "added": 126,
+    "removed": 0
+   },
+   {
+    "path": ".gitignore",
+    "added": 83,
+    "removed": 0
+   },
+   {
+    "path": "KNOVRA.yaml.example",
+    "added": 40,
+    "removed": 0
+   },
+   {
+    "path": "PROMPT_INDEX.md",
+    "added": 69,
+    "removed": 0
+   },
+   {
+    "path": "README.md",
+    "added": 114,
+    "removed": 0
+   },
+   {
+    "path": "ROADMAP.md",
+    "added": 89,
+    "removed": 0
+   },
+   {
+    "path": "agents/CLAUDE.md",
+    "added": 24,
+    "removed": 0
+   },
+   {
+    "path": "agents/CODEX.md",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "agents/GENERIC_AGENT.md",
+    "added": 42,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/Dockerfile",
+    "added": 24,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/package.json",
+    "added": 28,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/src/app.module.ts",
+    "added": 10,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/src/health/health.controller.ts",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/src/health/health.service.ts",
+    "added": 22,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/src/main.ts",
+    "added": 11,
+    "removed": 0
+   },
+   {
+    "path": "apps/api/tsconfig.json",
+    "added": 22,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/Dockerfile",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/api/health/route.ts",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/globals.css",
+    "added": 72,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/layout.tsx",
+    "added": 19,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/app/page.tsx",
+    "added": 158,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/next.config.js",
+    "added": 7,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/package.json",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/public/README.md",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "apps/web/tsconfig.json",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "docs/ARCHITECTURE.md",
+    "added": 154,
+    "removed": 0
+   },
+   {
+    "path": "docs/GIT_RULES.md",
+    "added": 167,
+    "removed": 0
+   },
+   {
+    "path": "docs/PRODUCT.md",
+    "added": 67,
+    "removed": 0
+   },
+   {
+    "path": "graph/queries.cypher",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "graph/schema.cypher",
+    "added": 30,
+    "removed": 0
+   },
+   {
+    "path": "infra/docker/docker-compose.yml",
+    "added": 132,
+    "removed": 0
+   },
+   {
+    "path": "infra/docker/init-postgres.sql",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "infra/terraform/main.tf",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "infra/terraform/variables.tf",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "package.json",
+    "added": 34,
+    "removed": 0
+   },
+   {
+    "path": "packages/config/package.json",
+    "added": 15,
+    "removed": 0
+   },
+   {
+    "path": "packages/config/src/index.ts",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "packages/config/src/schema.ts",
+    "added": 44,
+    "removed": 0
+   },
+   {
+    "path": "packages/config/tsconfig.json",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/package.json",
+    "added": 15,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/proto/service.proto",
+    "added": 37,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/src/context.ts",
+    "added": 38,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/src/events.ts",
+    "added": 26,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/src/health.ts",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/src/index.ts",
+    "added": 3,
+    "removed": 0
+   },
+   {
+    "path": "packages/contracts/tsconfig.json",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "packages/mcp/package.json",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "packages/mcp/src/index.ts",
+    "added": 1,
+    "removed": 0
+   },
+   {
+    "path": "packages/mcp/src/types.ts",
+    "added": 50,
+    "removed": 0
+   },
+   {
+    "path": "packages/mcp/tsconfig.json",
+    "added": 17,
+    "removed": 0
+   },
+   {
+    "path": "phases/01_FOUNDATION.md",
+    "added": 64,
+    "removed": 0
+   },
+   {
+    "path": "phases/02_PROJECT_INGESTION.md",
+    "added": 44,
+    "removed": 0
+   },
+   {
+    "path": "phases/03_CODE_INTELLIGENCE.md",
+    "added": 53,
+    "removed": 0
+   },
+   {
+    "path": "phases/04_CONTEXT_GRAPH.md",
+    "added": 68,
+    "removed": 0
+   },
+   {
+    "path": "phases/05_SEMANTIC_MEMORY.md",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "phases/06_DECISION_MEMORY.md",
+    "added": 39,
+    "removed": 0
+   },
+   {
+    "path": "phases/07_CONVERSATION_GIT_MEMORY.md",
+    "added": 46,
+    "removed": 0
+   },
+   {
+    "path": "phases/08_CONTEXT_PLANNER.md",
+    "added": 43,
+    "removed": 0
+   },
+   {
+    "path": "phases/09_MCP_AGENT_GATEWAY.md",
+    "added": 35,
+    "removed": 0
+   },
+   {
+    "path": "phases/10_AGENT_EVENTS.md",
+    "added": 39,
+    "removed": 0
+   },
+   {
+    "path": "phases/11_INCREMENTAL_INDEXING.md",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "phases/12_IMPACT_ANALYSIS.md",
+    "added": 39,
+    "removed": 0
+   },
+   {
+    "path": "phases/13_WEB_DASHBOARD.md",
+    "added": 43,
+    "removed": 0
+   },
+   {
+    "path": "phases/14_LOCAL_FIRST_DESKTOP.md",
+    "added": 29,
+    "removed": 0
+   },
+   {
+    "path": "phases/15_CLOUD_TEAM_SECURITY.md",
+    "added": 48,
+    "removed": 0
+   },
+   {
+    "path": "phases/16_EVALUATION_PRODUCTION.md",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "prompts/00_MASTER_SYSTEM_PROMPT.md",
+    "added": 124,
+    "removed": 0
+   },
+   {
+    "path": "prompts/01_REPO_AUDIT_PROMPT.md",
+    "added": 31,
+    "removed": 0
+   },
+   {
+    "path": "prompts/02_IMPLEMENT_PHASE_PROMPT.md",
+    "added": 53,
+    "removed": 0
+   },
+   {
+    "path": "prompts/03_DEBUG_PROMPT.md",
+    "added": 31,
+    "removed": 0
+   },
+   {
+    "path": "prompts/04_REFACTOR_PROMPT.md",
+    "added": 33,
+    "removed": 0
+   },
+   {
+    "path": "quality/ARCHITECTURE_REVIEW_PROMPT.md",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "quality/PERFORMANCE_REVIEW_PROMPT.md",
+    "added": 32,
+    "removed": 0
+   },
+   {
+    "path": "quality/PHASE_ACCEPTANCE_PROMPT.md",
+    "added": 48,
+    "removed": 0
+   },
+   {
+    "path": "quality/SECURITY_REVIEW_PROMPT.md",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/Cargo.lock",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/Cargo.toml",
+    "added": 13,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/Dockerfile",
+    "added": 15,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/cli/Cargo.toml",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/cli/src/main.rs",
+    "added": 178,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/Cargo.toml",
+    "added": 9,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/graph.rs",
+    "added": 62,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/lib.rs",
+    "added": 211,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/models.rs",
+    "added": 96,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/go.rs",
+    "added": 158,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/mod.rs",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/python.rs",
+    "added": 134,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/rust.rs",
+    "added": 190,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/parser/typescript.rs",
+    "added": 220,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/scanner.rs",
+    "added": 200,
+    "removed": 0
+   },
+   {
+    "path": "services/code-indexer/crates/core/src/storage.rs",
+    "added": 88,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/Dockerfile",
+    "added": 14,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/config.py",
+    "added": 19,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/app/main.py",
+    "added": 61,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/pyproject.toml",
+    "added": 24,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/requirements.txt",
+    "added": 8,
+    "removed": 0
+   },
+   {
+    "path": "services/context-engine/tests/test_health.py",
+    "added": 25,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/Dockerfile",
+    "added": 16,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/cmd/knovra/main.go",
+    "added": 342,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/go.mod",
+    "added": 3,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/config/config.go",
+    "added": 34,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/daemon/server.go",
+    "added": 101,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/daemon/server_test.go",
+    "added": 52,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/builder.go",
+    "added": 234,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/client.go",
+    "added": 116,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/cypher.go",
+    "added": 108,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/graph_test.go",
+    "added": 81,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/graph/models.go",
+    "added": 41,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/detector.go",
+    "added": 396,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/detector_test.go",
+    "added": 103,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/ignore.go",
+    "added": 121,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/metadata.go",
+    "added": 69,
+    "removed": 0
+   },
+   {
+    "path": "services/runtime/internal/ingest/store.go",
+    "added": 183,
+    "removed": 0
+   }
+  ]
+ }
+]
