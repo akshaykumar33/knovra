@@ -1,0 +1,26 @@
+[
+  {
+    "id": "seed-git-tracked",
+    "kind": "decision",
+    "title": "Index only what Git tracks",
+    "body": "Knovra lists files with git ls-files and falls back to walking the folder when Git is missing. .knovraignore can exclude more, but cannot re-include anything."
+  },
+  {
+    "id": "seed-redact-first",
+    "kind": "rule",
+    "title": "Redact before storing",
+    "body": "Tokens, passwords and private keys are redacted before text reaches the database. File contents shown here come from the index, never straight from disk."
+  },
+  {
+    "id": "seed-supersede",
+    "kind": "decision",
+    "title": "Revise memories, never overwrite them",
+    "body": "A new record supersedes the old one. Both stay readable, so the history of a choice survives."
+  },
+  {
+    "id": "seed-local-only",
+    "kind": "rule",
+    "title": "The workspace API answers only localhost by default",
+    "body": "middleware.ts rejects other hosts and cross-origin changes. The hosted demo opts out on purpose and gives every visitor a separate copy."
+  }
+]

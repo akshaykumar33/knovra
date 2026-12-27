@@ -3,6 +3,7 @@ import { PageHeader } from '@/components/shell/PageHeader';
 import { ThemeSwitch } from '@/components/shell/ThemeSwitch';
 import { IndexButton } from '@/components/workspace/IndexButton';
 import { EngineUnavailable, errorMessage } from '@/components/workspace/EngineUnavailable';
+import { DEMO } from '@/lib/server/demo';
 import { withProject, readStatus } from '@/lib/server/engine';
 import { absoluteTime } from '@/lib/format';
 
@@ -24,7 +25,7 @@ export default async function SettingsPage() {
 
   return (
     <>
-      <PageHeader title="Settings" description="Knovra keeps its configuration small on purpose. Everything below is stored on this machine." />
+      <PageHeader title="Settings" description={`Knovra keeps its configuration small on purpose.${DEMO ? '' : ' Everything below is stored on this machine.'}`} />
 
       <div className="settings">
         <section className="settings-row" aria-labelledby="appearance">

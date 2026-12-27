@@ -3,6 +3,7 @@ import { PageHeader } from '@/components/shell/PageHeader';
 import { ClientTabs, type ClientSetup } from '@/components/workspace/ClientTabs';
 import { CopyBlock } from '@/components/workspace/CopyBlock';
 import { EngineUnavailable, errorMessage } from '@/components/workspace/EngineUnavailable';
+import { DEMO } from '@/lib/server/demo';
 import { enginePaths, mcpTools, projectRoot } from '@/lib/server/engine';
 
 export const dynamic = 'force-dynamic';
@@ -19,8 +20,8 @@ const AGENT_INSTRUCTIONS = `## Project memory (Knovra)
 export default async function ConnectPage() {
   let cli: string, root: string, tools: { name: string; description: string }[];
   try {
-    cli = slash(enginePaths().cli);
-    root = slash(projectRoot());
+    cli = DEMO ? '/path/to/knovra/packages/local/src/cli.mjs' : slash(enginePaths().cli);
+    root = DEMO ? '/path/to/your/project' : slash(projectRoot());
     tools = await mcpTools();
   } catch (error) {
     return (
